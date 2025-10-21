@@ -1,0 +1,15 @@
+D:\C# Practice\BaiscLinq\BaiscLinq\bin\Debug\net6.0\BaiscLinq.exe
+D:\C# Practice\BaiscLinq\BaiscLinq\bin\Debug\net6.0\BaiscLinq.deps.json
+D:\C# Practice\BaiscLinq\BaiscLinq\bin\Debug\net6.0\BaiscLinq.runtimeconfig.json
+D:\C# Practice\BaiscLinq\BaiscLinq\bin\Debug\net6.0\BaiscLinq.dll
+D:\C# Practice\BaiscLinq\BaiscLinq\bin\Debug\net6.0\BaiscLinq.pdb
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\BaiscLinq.csproj.AssemblyReference.cache
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\BaiscLinq.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\BaiscLinq.AssemblyInfoInputs.cache
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\BaiscLinq.AssemblyInfo.cs
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\BaiscLinq.csproj.CoreCompileInputs.cache
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\BaiscLinq.dll
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\refint\BaiscLinq.dll
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\BaiscLinq.pdb
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\BaiscLinq.genruntimeconfig.cache
+D:\C# Practice\BaiscLinq\BaiscLinq\obj\Debug\net6.0\ref\BaiscLinq.dll
